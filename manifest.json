@@ -1,0 +1,16 @@
+{
+  "product": "Lumo Core 11",
+  "publisher": "Lumo Lab",
+  "latest_version": "1.0",
+  "release_date": "2026-12-30",
+  "min_version": "1.0",
+  "changelog": [
+    "Первая официальная сборка Lumo Core 11 v1.0 (Windows 11 Pro RU x64)",
+    "Фирменная панель Lumo Core Panel с 8 модулями и OTA-обновлениями",
+    "5 фирменных обоев Lumo Core 11 и OEM-брендинг Lumo Lab",
+    "Встроенные офлайн-установщики программ и стабильные системные оптимизации"
+  ],
+  "package_url": "",
+  "package_sha256": "",
+  "apply_script": ""
+}
