@@ -1,16 +1,14 @@
 {
   "product": "Lumo Core 11",
   "publisher": "Lumo Lab",
-  "latest_version": "1.0",
-  "release_date": "2026-12-30",
+  "latest_version": "1.2.0",
+  "release_date": "2026-12-31",
   "min_version": "1.0",
   "changelog": [
-    "Первая официальная сборка Lumo Core 11 v1.0 (Windows 11 Pro RU x64)",
-    "Фирменная панель Lumo Core Panel с 8 модулями и OTA-обновлениями",
-    "5 фирменных обоев Lumo Core 11 и OEM-брендинг Lumo Lab",
-    "Встроенные офлайн-установщики программ и стабильные системные оптимизации"
+    "Новогоднее оформление интерфейса Lumo Core Panel 2027 (плавный снег, зимние акценты и переключатель режима)",
+    "Полный пакет улучшений v1.1: 3D-иконка, мониторинг S.M.A.R.T. и температур, чистый откат стилей, тихий автозапуск и 10 обоев 4K"
   ],
-  "package_url": "",
-  "package_sha256": "",
-  "apply_script": ""
+  "package_url": "https://drive.usercontent.google.com/download?id=1HacMH2J7jAJwwx4YBTtveXLG2xGFUm6R&export=download&confirm=t",
+  "package_sha256": "740efde83c4e394dc40eedaee7c28b3b5b84b2f969b66504e8ce09499261595a",
+  "apply_script": "apply.ps1"
 }
